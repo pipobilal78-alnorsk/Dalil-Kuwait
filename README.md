@@ -1,20 +1,10 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🇰🇼 دليل الكويت الشامل — Kuwait Explorer Pro
 
-# Run and deploy your AI Studio app
+دليل سياحي وثقافي تفاعلي مستقل لاستكشاف دولة الكويت باللغتين العربية والإنجليزية.
 
-This contains everything you need to run your app locally.
+🌐 **الموقع المباشر:** [https://www.dalil-kuwait.it.com](https://www.dalil-kuwait.it.com/)
 
-View your app in AI Studio: https://ai.studio/apps/drive/1bJ4Jvcj3Z8qgmF6VGOx7h5nG--qNmM3h
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## أقسام الدليل
+- 📍 [أبرز المعالم السياحية في الكويت](https://www.dalil-kuwait.it.com/landmarks.html) (أبراج الكويت، سوق المباركية، حديقة الشهيد، مركز جابر الثقافي، الأفنيوز، جزيرة فيلكا)
+- 🍽️ [أفضل المطاعم الكويتية والريوق](https://www.dalil-kuwait.it.com/restaurants.html) (فريج صويلح، دار حمد، ميس الغانم، مطاعم المباركية)
+- 💷 [الدينار الكويتي ومخطط الرحلات السياحية](https://www.dalil-kuwait.it.com/currency.html) (حاسبة KWD، جدول 1 و3 و5 أيام، أرقام الطوارئ 112)

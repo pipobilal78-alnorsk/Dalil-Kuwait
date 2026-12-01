@@ -267,9 +267,30 @@
   </header>
 
   <!-- =====================================================================
-       MAIN CONTENT CONTAINER
+       MAIN CONTENT CONTAINER (Pre-rendered Semantic SEO Content + Dynamic App)
        ===================================================================== -->
-  <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8" id="mainContainer"></main>
+  <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8" id="mainContainer">
+    <section class="bg-white rounded-3xl p-6 sm:p-10 border border-sky-100 shadow-sm space-y-6">
+      <h1 class="text-3xl sm:text-4xl font-black text-sky-950">دليل الكويت الشامل — السياحة والمعالم والمطاعم في دولة الكويت (Kuwait Explorer)</h1>
+      <p class="text-slate-700 leading-relaxed">
+        مرحباً بك في <strong>دليل الكويت الشامل</strong> (Kuwait Explorer Pro)، دليلك السياحي والثقافي التفاعلي المستقل لاستكشاف دولة الكويت باللغتين العربية والإنجليزية. يضم الدليل أهم المعالم السياحية مثل <strong>أبراج الكويت</strong>، <strong>سوق المباركية التراثي</strong>، <strong>مركز الشيخ جابر الأحمد الثقافي</strong>، <strong>حديقة الشهيد</strong>، <strong>المسجد الكبير</strong>، <strong>مجمع الأفنيوز</strong>، <strong>مجمع 360</strong>، و<strong>جزيرة فيلكا</strong>.
+      </p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <a href="/landmarks.html" class="block p-5 rounded-2xl bg-sky-50 border border-sky-200 hover:bg-sky-100 transition">
+          <h2 class="text-lg font-black text-sky-900 mb-1">📍 أبرز معالم الكويت والسياحة</h2>
+          <p class="text-xs text-slate-600">دليل مفصل لأبراج الكويت، سوق المباركية، حديقة الشهيد، مركز جابر الثقافي، والأفنيوز مع أوقات الزيارة والخرائط.</p>
+        </a>
+        <a href="/restaurants.html" class="block p-5 rounded-2xl bg-sky-50 border border-sky-200 hover:bg-sky-100 transition">
+          <h2 class="text-lg font-black text-sky-900 mb-1">🍽️ أفضل المطاعم الكويتية والريوق</h2>
+          <p class="text-xs text-slate-600">تعرف على أشهر المطاعم التراثية في الكويت مثل فريج صويلح، دار حمد، ميس الغانم، ومطاعم سوق المباركية.</p>
+        </a>
+        <a href="/currency.html" class="block p-5 rounded-2xl bg-sky-50 border border-sky-200 hover:bg-sky-100 transition">
+          <h2 class="text-lg font-black text-sky-900 mb-1">💷 الدينار الكويتي ومخطط الرحلات</h2>
+          <p class="text-xs text-slate-600">أسعار صرف الدينار الكويتي (KWD)، جدول سياحي لـ 1 و3 و5 أيام في الكويت، واللهجة الكويتية وأرقام الطوارئ 112.</p>
+        </a>
+      </div>
+    </section>
+  </main>
 
   <!-- =====================================================================
        MODAL FOR MAP & LANDMARK DETAILS
@@ -302,6 +323,13 @@
         </div>
         <p class="text-xs font-bold text-white"><span onclick="App.promptOwnerPin()" class="cursor-pointer select-none" title="Owner Access">©</span> <span id="footerYear"></span> <span class="text-sky-300">دليل الكويت الشامل • Kuwait Explorer Pro</span></p>
         <p class="text-[11px] text-sky-400 mt-1" id="footerRights">دليل سياحي وثقافي مستقل غير تابع لأي جهة حكومية • Independent Tourism & Cultural Guide</p>
+        <nav aria-label="أقسام الدليل" class="mt-3 flex flex-wrap items-center justify-center md:justify-end gap-3 text-[11px] font-bold text-sky-300">
+          <a href="/landmarks.html" class="hover:text-white underline">معالم الكويت السياحية</a>
+          <span>•</span>
+          <a href="/restaurants.html" class="hover:text-white underline">أفضل مطاعم الكويت</a>
+          <span>•</span>
+          <a href="/currency.html" class="hover:text-white underline">الدينار الكويتي وجدول الرحلة</a>
+        </nav>
       </div>
     </div>
   </footer>
